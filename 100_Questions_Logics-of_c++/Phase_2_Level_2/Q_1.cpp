@@ -2,18 +2,12 @@
 using namespace std;
 int main()
 {
-    int n;
-    cin>>n;
-    if(n>5 &&n<12){
-        cout<<"Good Morning"<<endl;
-    }
-    else if(n>11&&n<17){
-        cout<<"Good Afternoon"<<endl;
-    }
-    else if(n>16&&n<21){
-        cout<<"Good Evening"<<endl;
+    int n,m,o;
+    cin>>n>>m>>o;;
+    if(n+m>o && n+o>m && m+o>n){
+        cout<<"Triangle is valid"<<endl;
     }
     else{
-        cout<<"Good Night"<<endl;
+        cout<<"Triangle is not valid"<<endl;
     }
 }
