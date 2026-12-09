@@ -10,11 +10,11 @@ int main()
     cin >> n;
     if (isEven(n))
     {
-        cout << "true";
+        cout << "EVEN";
     }
     else
     {
-        cout << "false";
+        cout << "ODD";
     }
     return 0;
 }
