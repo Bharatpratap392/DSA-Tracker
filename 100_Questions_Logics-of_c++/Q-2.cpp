@@ -1,6 +1,6 @@
+##comparison between three number which is bigger out of them 
 #include <bits/stdc++.h>
 using namespace std;
-
 int main()
 {
     int a, b, c;
