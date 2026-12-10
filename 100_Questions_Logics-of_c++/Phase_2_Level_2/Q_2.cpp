@@ -3,7 +3,7 @@ using namespace std;
 int main()
 {
     int n,m,o;
-    cin>>n>>m>>o;;
+    cin>>n>>m>>o;
     if((n==m)==o){
         cout<<"Equilateral Triangle"<<endl;
     }
