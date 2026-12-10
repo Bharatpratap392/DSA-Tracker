@@ -5,10 +5,10 @@ int main()
     int n,m;
     cin>>n>>m;
     if( m!=0 && n%m==0){
-        cout<<"n is a multiple of m "<<endl;
+        cout<<"n is a multiple of m "<<'\n';
     }
     else if(n!=0 && m%n==0){
-        cout<<"m is a multiple of n "<<endl;
+        cout<<"m is a multiple of n "<<'\n';
     }
     else {
         cout<<"not multiple of each other"<<'\n';
