@@ -4,16 +4,10 @@ int main()
 {
     int n;
     cin>>n;
-    if(n>5 &&n<12){
-        cout<<"Good Morning"<<endl;
+    if(n>=18){
+        cout<<"Eligible for vote"<<endl;
     }
-    else if(n>11&&n<17){
-        cout<<"Good Afternoon"<<endl;
-    }
-    else if(n>16&&n<21){
-        cout<<"Good Evening"<<endl;
-    }
-    else{
-        cout<<"Good Night"<<endl;
+    else if(n<18){
+        cout<<"Not eligible for vote"<<endl;
     }
 }
