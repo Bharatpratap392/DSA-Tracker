@@ -1,4 +1,4 @@
-//Write a Program to Find the ASCII Value of a Character
+//Write a Program to Find divisible by 3 and 5
 #include <bits/stdc++.h>
 using namespace std;
 
