@@ -1,4 +1,5 @@
-//Write a Program to Print Check Whether a Character is an Alphabet or Not
+//Write a Program to Print Check whether it's leap year or not
+
 #include <bits/stdc++.h>
 using namespace std;
 
