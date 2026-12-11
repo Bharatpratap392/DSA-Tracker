@@ -4,17 +4,13 @@ int main()
 {
     int n;
     cin>>n;
-    int a=n/100;
-    int b=(n/10)%10;
-    int c=n%10;
+    int a=n/1000;
+    int d=n%10;
 
-    if(b>a && b>c){
-        cout<<"b is largest "<<'\n';
-    }
-    else if(b<a && b<c){
-        cout<<"b is smallest "<<'\n';
+    if(a==d){
+        cout<<"first and last digit are equals  "<<'\n';
     }
     else{
-        cout<<"b is neither"<<'\n';
+        cout<<"first and last digit are not equal"<<'\n';
     }
 }
