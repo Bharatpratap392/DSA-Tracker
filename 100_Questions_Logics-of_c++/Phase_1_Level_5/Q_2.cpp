@@ -13,3 +13,5 @@ int main()
         cout << "It does not form a Pythagorean triplet" << '\n';
     }
 }
+
+
